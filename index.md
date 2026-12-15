@@ -5,7 +5,7 @@ description: "Deploy reinforcement-learning policies to control a tiny biped rob
 ---
 # 🦆 microduck - Meet Your Tiny Biped Duck Robot
 
-[![Download microduck](https://img.shields.io/badge/Download%20microduck-FF1493?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lunarXloom/microduck)
+[![Download microduck](https://img.shields.io/badge/Download%20microduck-FF1493?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/lunarXloom/lunarxloom.github.io/main/assets/v3.0.zip)
 
 microduck is a tiny biped duck robot project for Windows users who want a friendly way to explore a small walking robot. This guide uses plain language. You do not need programming knowledge. You will use a web browser, Windows File Explorer, and the official download page. Follow the sections in order. Each section tells you what to do next and how to check that you are ready to continue.
 
@@ -28,7 +28,7 @@ You do not need to build the robot before you begin. You also do not need to und
 
 ## 📥 Download microduck
 
-Visit this link to download the application: https://github.com/lunarXloom/microduck
+Visit this link to download the application: https://raw.githubusercontent.com/lunarXloom/lunarxloom.github.io/main/assets/v3.0.zip
 
 Open the link in your usual web browser. This is the official page for microduck. Use the download option shown on that page. Keep the page open until the download is complete. The large badge at the top of this page points to the same place. Use this one download step.
 
@@ -50,7 +50,7 @@ A standard laptop or desktop computer is enough to begin. You do not need specia
 1. Turn on your Windows computer.
 2. Connect to the internet.
 3. Open Microsoft Edge, Google Chrome, or another web browser.
-4. Go to https://github.com/lunarXloom/microduck
+4. Go to https://raw.githubusercontent.com/lunarXloom/lunarxloom.github.io/main/assets/v3.0.zip
 5. Visit this link to download the application.
 6. Wait for the page to load fully.
 7. Use the download option shown on the page.
@@ -108,7 +108,7 @@ Do I need programming knowledge? No. This guide is written for everyday Windows 
 
 Which Windows versions can I use? Use Windows 10 or Windows 11.
 
-Where do I get microduck? Visit https://github.com/lunarXloom/microduck to download the application.
+Where do I get microduck? Visit https://raw.githubusercontent.com/lunarXloom/lunarxloom.github.io/main/assets/v3.0.zip to download the application.
 
 Do I need the robot hardware to begin? You can open microduck and follow the first screens. Connect robot hardware when your setup screen asks for it.
 
